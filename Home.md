@@ -11,6 +11,6 @@
 
 **[Building a Series of Prototypes](https://drive.google.com/file/d/1zIY08Cw1rOjD8Ep5TPsi30DC0ga_er2r/view?usp=sharing)** (~12MB PDF)
 
-**[Project Poster](https://drive.google.com/file/d/11DdPvviGJdc9MWMa1SpnhP032EuvOdH9/view?usp=sharing)** (~2MB JPG)
+![Made Order Advisor Touchscreen Employee Scanning Barcodes](https://github.com/bizkiwi/made-order-advisor/blob/main/docs/serial-port-monitor-project-poster.jpg)
 
 **[Project Report](https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing)** (~22MB PDF)
