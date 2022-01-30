@@ -18,8 +18,6 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 
 ![Improved Method for Serving and Order](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/improved-method-for-serving-an-order.jpg)
 
-![Serial Port Monitor Project Poster](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-project-poster.jpg)
-
 
 ## Development Process
 
@@ -45,6 +43,8 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 
 
 ## Project Documentation
+
+![Serial Port Monitor Project Poster](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-project-poster.jpg)
 
 **[Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF)
 
