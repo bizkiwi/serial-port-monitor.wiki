@@ -52,7 +52,7 @@ This project was originally completed by Stephen Julian as part of his Bachelor 
 
 While this wiki summarises the project, the complete original project documentation is available in Adobe PDF format below:
 
-**Julian, Stephen (2018). [Serial Port Monitor - Making Service Faster - DE6102 Engineering Project Report](https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing)** (~22MB PDF, 36 pages)
+**Julian, Stephen (2018). [Serial Port Monitor - Making Service Faster - DE6102 Project Report](https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing)** (~22MB PDF, 36 pages)
 
 **Julian, Stephen (2018). [Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF, 5 pages)
 
