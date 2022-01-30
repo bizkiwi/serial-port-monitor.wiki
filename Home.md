@@ -21,10 +21,17 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 ![Serial Port Monitor Project Poster](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-project-poster.jpg)
 
 
+## Development Process
+
+### Series of Rapid Prototypes
+
+![Prototype V1 Breadboard Ciruit](prototype-v1-breadboard-circuit.jpg)
+
+
 ## Project Documentation
 
 **[Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF)
 
 **[Building a Series of Prototypes](https://drive.google.com/file/d/1zIY08Cw1rOjD8Ep5TPsi30DC0ga_er2r/view?usp=sharing)** (~12MB PDF)
 
-**[Project Report](https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing)** (~22MB PDF)
+**[Project Report](https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing)** (~22MB PDF, 36 pages)
