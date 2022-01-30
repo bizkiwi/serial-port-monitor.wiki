@@ -48,15 +48,12 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 
 This project was originally completed by Stephen Julian as part of his Bachelor of Engineering Technology (Electrical) studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
 
-While this wiki summarises the project, the complete original project documentation is available in Adobe PDF format below:
-
-**Julian, Stephen (30/11/2018). [Project Report for a Wireless Temperature Monitoring Device.](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
-
-
 ![Serial Port Monitor Project Poster](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-project-poster.jpg)
 
-**[Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF, 5 pages)
+While this wiki summarises the project, the complete original project documentation is available in Adobe PDF format below:
 
-**[Building a Series of Prototypes](https://drive.google.com/file/d/1zIY08Cw1rOjD8Ep5TPsi30DC0ga_er2r/view?usp=sharing)** (~12MB PDF, 4 pages)
+**Julian, Stephen (2018). [Serial Port Monitor - Making Service Faster - DE6102 Engineering Project Report](https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing)** (~22MB PDF, 36 pages)
 
-**[Project Report](https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing)** (~22MB PDF, 36 pages)
+**Julian, Stephen (2018). [Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF, 5 pages)
+
+**Julian, Stephen (2018). [Making Fast Service Faster - Building a Series of Prototypes](https://drive.google.com/file/d/1zIY08Cw1rOjD8Ep5TPsi30DC0ga_er2r/view?usp=sharing)** (~12MB PDF, 4 pages)
