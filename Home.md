@@ -1,22 +1,27 @@
-# Serial Port Monitor wiki
+# Serial Port Monitor Wiki
 
 ## Introduction
+
+### Overview
 
 The Serial Port Monitor is an Arduino-based device capable of monitoring and non-invasively intercepting data sent between a PC and a thermal printer connected via RS-232 serial cable. The device firmware parses intercepted text data for preset keywords to locate positioning of text characters of interest. Successful parsing and reading triggers writing of data to an LCD module and the USB port which connects the device to a second PC as USB host.
 
 The Serial Port Monitor was originally designed as a hardware addon improvement to the **[Made Order Advisor](https://github.com/bizkiwi/made-order-advisor/)** for automating the previously manual process of Pick Slip barcode scanning when orders are completed. However, the device has other potential applications, such data collection as part of a customer loyalty programme.
 
 
-### Original vs Improved Methods for Serving an Order
+### Original Method for Serving an Order
 
 ![Original Method for Serving and Order](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/original-method-for-serving-an-order.jpg)
+
+
+### Improved Method for Serving an Order
 
 ![Improved Method for Serving and Order](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/improved-method-for-serving-an-order.jpg)
 
 ![Serial Port Monitor Project Poster](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-project-poster.jpg)
 
 
-### Project Documentation
+## Project Documentation
 
 **[Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF)
 
