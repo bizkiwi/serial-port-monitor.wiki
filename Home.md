@@ -25,7 +25,7 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 
 ### Series of Rapid Prototypes
 
-![Prototype V1 Breadboard Ciruit](prototype-v1-breadboard-circuit.jpg)
+![Prototype V1 Breadboard Ciruit](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/prototype-v1-breadboard-circuit.jpg)
 
 
 ## Project Documentation
