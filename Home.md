@@ -2,8 +2,9 @@
 
 ## Introduction
 
+**[Original Method for Serving and Order](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/original-method-for-serving-an-order.jpg)** (~2MB JPG)
 
-
+**[Improved Method for Serving and Order](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/improved-method-for-serving-an-order.jpg)
 
 **[Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF)
 
