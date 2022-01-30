@@ -44,9 +44,14 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 ![Prototype V3: Two Tested Devices](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-2-tested-prototype-v3-units.jpg)
 
 
+## References
 
+This project was originally completed by Stephen Julian as part of his Bachelor of Engineering Technology (Electrical) studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
 
-## Project Documentation
+While this wiki summarises the project, the complete original project documentation is available in Adobe PDF format below:
+
+**Julian, Stephen (30/11/2018). [Project Report for a Wireless Temperature Monitoring Device.](https://drive.google.com/file/d/1ZjSyXbNijEwYDbYS0D6dacefCjDXCIp1/view?usp=sharing)** (~58MB PDF, 59 pages)
+
 
 ![Serial Port Monitor Project Poster](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-project-poster.jpg)
 
