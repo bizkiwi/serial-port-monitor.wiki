@@ -23,9 +23,19 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 
 ## Development Process
 
-### Series of Rapid Prototypes
+### Prototype V1: Breadboard Circuit
 
-![Prototype V1 Breadboard Ciruit](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/prototype-v1-breadboard-circuit.jpg)
+![Prototype V1: Breadboard Circuit](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/prototype-v1-breadboard-circuit.jpg)
+
+
+### Prototype V2: Breadboard Circuit
+
+![Prototype V2: With LCD Module and Enclosure](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-assembled-device.jpg)
+
+
+### Prototype V3: With Custom PCB
+
+![Prototype V3: With Custom PCB](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-assembled-device.jpg)
 
 
 ## Project Documentation
