@@ -43,8 +43,6 @@ serial-port-monitor-prototype-v3-components.jpg)
 ![Prototype V3: With Custom PCB](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-assembled-device.jpg)
 
 
-
-
 ## Project Documentation
 
 **[Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF)
