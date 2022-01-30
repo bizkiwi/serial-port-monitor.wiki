@@ -32,6 +32,8 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 
 ![Prototype V2: With LCD Module and Enclosure](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-assembled-device.jpg)
 
+![Prototype V2: Assembled Device](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-assembled-device.jpg)
+
 
 ### Prototype V3: With Custom PCB
 
@@ -40,6 +42,10 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 ![Prototype V3: Making Serial Port Monitor Prototype V3](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/making-serial-port-monitor-prototype-v3.jpg)
 
 ![Prototype V3: With Custom PCB](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-assembled-device.jpg)
+
+![Prototype V3: Two Tested Devices](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-2-tested-prototype-v3-units.jpg)
+
+
 
 
 ## Project Documentation
