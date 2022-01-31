@@ -20,4 +20,4 @@
 
 ## [Getting Started](https://github.com/bizkiwi/serial-port-monitor/wiki#getting-started)
 
-## [References](https://github.com/bizkiwi/serial-port-monitor/wiki#references)
+## [References](https://github.com/bizkiwi/serial-port-monitor/wiki#References)
