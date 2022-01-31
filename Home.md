@@ -1,13 +1,28 @@
 # Serial Port Monitor Wiki
 
 ## Introduction
+The Serial Port Monitor, also known as AutoScan, is an Arduino-based device capable of monitoring and non-invasively intercepting data sent between a PC and a thermal printer connected via RS-232 serial cable. The device firmware parses intercepted text data for preset keywords to locate positioning of text characters of interest. Successful parsing and reading triggers writing of data to an LCD module and the USB port which connects the device to a second PC as USB host.
 
-The Serial Port Monitor is an Arduino-based device capable of monitoring and non-invasively intercepting data sent between a PC and a thermal printer connected via RS-232 serial cable. The device firmware parses intercepted text data for preset keywords to locate positioning of text characters of interest. Successful parsing and reading triggers writing of data to an LCD module and the USB port which connects the device to a second PC as USB host.
 
-The Serial Port Monitor was originally designed as a hardware addon improvement to the **[Made Order Advisor](https://github.com/bizkiwi/made-order-advisor/)** for automating the previously manual process of Pick Slip barcode scanning when orders are completed. However, the device has other potential applications, such data collection as part of a customer loyalty programme.
+## Motivation
+The Serial Port Monitor was originally designed as a hardware addon improvement to the **[Made Order Advisor](https://github.com/bizkiwi/made-order-advisor/wiki)** for automating the previously manual process of Pick Slip barcode scanning when orders are completed. However, the device has other potential applications, such data collection as part of a customer loyalty programme.
+
+Automated monitoring of the content of data sent to printers has a wide range of potential applications in Quick Service Restaurants and many other customer service and other industries.
 
 
 ## Requirements
+The objective of this project was to build a Serial Port Monitor device capable of monitoring and non-invasively intercepting data sent between a PC and an RS-232 connected thermal printer. The device firmware is required to parse intercepted text data for keywords and trigger events by writing data to a USB port connecting the device to a PC as the USB host.
+
+
+## Research
+There are various hardware RS-232 serial Input / Output (IO) monitors currently available in the market. These typically capture data transmitted along a serial cable and forward all of this data to a PC or server for analysis with protocol analyzer software.
+
+Broadly the market is split into 3 categories including devices with data forwarding via:
+1. USB interface.
+2. Ethernet interface.
+3. Bluetooth interface.
+
+Market research was unable to find existing hardware capable of on-board protocol analysis (parse for key word/s of interest using delimiters) as they instead perform this function with external servers or PC hardware and software.
 
 
 ## Methodology
