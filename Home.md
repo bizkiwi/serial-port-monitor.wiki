@@ -60,7 +60,7 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 ## Getting Started
 
 
-## References
+#References
 
 This project was originally completed by **Stephen Julian** as part of his **New Zealand Diploma of Engineering (Electronics)** studies. This GitHub repository delivers on intentions to publish the project work under the **MIT Licence**.
 
