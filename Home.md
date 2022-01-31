@@ -15,9 +15,10 @@ The objective of this project was to build a Serial Port Monitor device capable 
 
 
 ## Research
-There are various hardware RS-232 serial Input / Output (IO) monitors currently available in the market. These typically capture data transmitted along a serial cable and forward all of this data to a PC or server for analysis with protocol analyzer software.
+Information and content for this report was gathered from photographs, diagrams and screenshots taken during the project, content sourced from Internet websites.
+Various hardware RS-232 serial Input / Output (IO) monitors were found to be currently available in the market. These typically capture data transmitted along a serial cable and forward all of this data to a PC or server for analysis with protocol analyzer software.
 
-Broadly the market is split into 3 categories including devices with data forwarding via:
+**Broadly the market is split into 3 categories including devices with data forwarding via:**
 1. USB interface.
 2. Ethernet interface.
 3. Bluetooth interface.
@@ -26,14 +27,14 @@ Market research was unable to find existing hardware capable of on-board protoco
 
 
 ## Methodology
+An Agile approach to rapid prototyping was adopted to build a series of prototypes with each prototype improved upon incrementally compared with the previous one.
+
 
 ### Original Method for Serving an Order
-
 ![Original Method for Serving and Order](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/original-method-for-serving-an-order.jpg)
 
 
 ### Improved Method for Serving an Order
-
 ![Improved Method for Serving and Order](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/improved-method-for-serving-an-order.jpg)
 
 
