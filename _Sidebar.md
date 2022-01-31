@@ -22,11 +22,15 @@
 
 ## [Features Wish List   ](#features-wish-list) ##
 
-## [Change Log   ](#change-log) ##
+## [Changes Log   ](#changes-log) ##
 
 ## [Bill of Materials (BOM)   ](#build-of-materials-bom) ##
 
 ## [Getting Started   ](#getting-started) ##
+
+## [Testing   ](#testing) ##
+
+## [Conclusion   ](#conclusion) ##
 
 ## [References   ](#references) ##
 
