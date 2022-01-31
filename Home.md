@@ -7,6 +7,9 @@ The Serial Port Monitor is an Arduino-based device capable of monitoring and non
 The Serial Port Monitor was originally designed as a hardware addon improvement to the **[Made Order Advisor](https://github.com/bizkiwi/made-order-advisor/)** for automating the previously manual process of Pick Slip barcode scanning when orders are completed. However, the device has other potential applications, such data collection as part of a customer loyalty programme.
 
 
+## Requirements
+
+
 ## Methodology
 
 ### Original Method for Serving an Order
@@ -59,12 +62,11 @@ components can be soldered in future device variants based around this board.
 
 ![Prototype V3: Two Tested Devices](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-2-tested-prototype-v3-units.jpg)
 
-
 ![Serial Port Monitor Project Poster](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-project-poster.jpg)
 
 
 ## Cloud Services
-
+N/A
 
 ## Integrations
 
@@ -72,10 +74,10 @@ The **Serial Port Monitor**, also known as **AutoScan**, was designed to automat
 
 
 ## Features Wish List
-
+Optoisolation circuit.
 
 ## Change Log
-
+N/A
 
 ## Parts List
 
@@ -94,3 +96,6 @@ This project was originally completed by **Stephen Julian** as part of his **New
 **Julian, Stephen (2018). [Serial Port Monitor - Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF, 5 pages)
 
 **Julian, Stephen (2018). [Serial Port Monitor - Building a Series of Prototypes](https://drive.google.com/file/d/1zIY08Cw1rOjD8Ep5TPsi30DC0ga_er2r/view?usp=sharing)** (~12MB PDF, 4 pages)
+
+
+## Appendices
