@@ -33,10 +33,10 @@ The objective for Prototype 1 was to complete a simple functional prototype and 
 While Prototype 1 was found to be functionally successful during trials a great deal of improvement would be needed to sustain the harsh environment of a Quick Service Restaurant (QSR).
 
 Goals for Prototype 2 included addition of:
-● Water resistant enclosure
-● Water resistant cable gland
-● Water resistant Reset button
-● LCD module for display of Order Numbers and Device Status
+* Water resistant enclosure
+* Water resistant cable gland
+* Water resistant Reset button
+* LCD module for display of Order Numbers and Device Status
 
 ![Prototype V2: Making Serial Port Monitor Prototype V2](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/making-serial-port-monitor-prototype-v2.jpg)
 
@@ -67,6 +67,8 @@ components can be soldered in future device variants based around this board.
 
 
 ## Integrations
+
+The **Serial Port Monitor**, also known as **AutoScan**, was designed to automate the barcode scanning process of the **[Made Order Advisor (MOA)](https://github.com/bizkiwi/made-order-advisor/wiki)** order ready customer notification system.
 
 
 ## Features Wish List
