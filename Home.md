@@ -54,7 +54,7 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 ## Features Wish List / TODO
 
 
-## Change Log
+# Change Log
 
 
 ## Getting Started
