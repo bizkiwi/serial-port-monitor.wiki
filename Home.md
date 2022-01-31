@@ -21,6 +21,8 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 
 ## Prototype V1: Breadboard
 
+The objective for Prototype 1 was to complete a simple functional prototype and successfully test this under controlled conditions in a real world Quick Service Restaurant (QSR).
+
 ![Prototype V1: Breadboard Circuit](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/prototype-v1-breadboard-circuit.jpg)
 
 ![Prototype V1: With Enclosure](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-prototype-v3-in-enclosure.jpg)
@@ -28,12 +30,28 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 
 ## Prototype V2: LCD, Case
 
+While Prototype 1 was found to be functionally successful during trials a great deal of improvement would be needed to sustain the harsh environment of a Quick Service Restaurant (QSR).
+
+Goals for Prototype 2 included addition of:
+● Water resistant enclosure
+● Water resistant cable gland
+● Water resistant Reset button
+● LCD module for display of Order Numbers and Device Status
+
 ![Prototype V2: Making Serial Port Monitor Prototype V2](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/making-serial-port-monitor-prototype-v2.jpg)
 
 ![Prototype V2: Assembled Device](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-assembled-device.jpg)
 
 
 ## Prototype V3: Custom PCB
+
+Prototype 2 was functionally successful however it also highlighted some important issues to resolve. The enclosure space was too crowded and this was largely due to there being so many connection wires.
+
+Goals for Prototype 3:
+* Replacement of the mini breadboard (and the wiring introduced in Prototype 2)
+with a single PCB Adapter Board (PCB V1).
+* Addition of protoboard space on the PCB where if needed additional
+components can be soldered in future device variants based around this board.
 
 ![Prototype V3: Components ready for Assembly](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-prototype-v3-components.jpg)
 
