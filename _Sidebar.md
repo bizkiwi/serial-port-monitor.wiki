@@ -24,7 +24,7 @@
 
 ## [Change Log   ](#change-log) ##
 
-## [Parts List   ](#parts-list) ##
+## [Bill of Materials (BOM)   ](#build-of-materials-bom) ##
 
 ## [Getting Started   ](#getting-started) ##
 
