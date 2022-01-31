@@ -2,12 +2,12 @@
 
 ## Introduction
 
-### Overview
-
 The Serial Port Monitor is an Arduino-based device capable of monitoring and non-invasively intercepting data sent between a PC and a thermal printer connected via RS-232 serial cable. The device firmware parses intercepted text data for preset keywords to locate positioning of text characters of interest. Successful parsing and reading triggers writing of data to an LCD module and the USB port which connects the device to a second PC as USB host.
 
 The Serial Port Monitor was originally designed as a hardware addon improvement to the **[Made Order Advisor](https://github.com/bizkiwi/made-order-advisor/)** for automating the previously manual process of Pick Slip barcode scanning when orders are completed. However, the device has other potential applications, such data collection as part of a customer loyalty programme.
 
+
+## Methodology
 
 ### Original Method for Serving an Order
 
@@ -19,23 +19,21 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 ![Improved Method for Serving and Order](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/improved-method-for-serving-an-order.jpg)
 
 
-## Development Process
-
-### Prototype V1: Breadboard Circuit
+## Prototype V1: Breadboard
 
 ![Prototype V1: Breadboard Circuit](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/prototype-v1-breadboard-circuit.jpg)
 
 ![Prototype V1: With Enclosure](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-prototype-v3-in-enclosure.jpg)
 
 
-### Prototype V2: With LCD Module and Enclosure
+## Prototype V2: LCD, Case
 
 ![Prototype V2: Making Serial Port Monitor Prototype V2](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/making-serial-port-monitor-prototype-v2.jpg)
 
 ![Prototype V2: Assembled Device](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-assembled-device.jpg)
 
 
-### Prototype V3: With Custom PCB
+## Prototype V3: Custom PCB
 
 ![Prototype V3: Components ready for Assembly](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-prototype-v3-components.jpg)
 
@@ -45,6 +43,19 @@ The Serial Port Monitor was originally designed as a hardware addon improvement 
 
 
 ![Serial Port Monitor Project Poster](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-project-poster.jpg)
+
+
+## Integrations
+
+
+## Features Wish List / TODO
+
+
+## Change Log
+
+
+## Getting Started
+
 
 ## References
 
