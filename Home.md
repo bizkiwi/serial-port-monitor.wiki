@@ -115,9 +115,9 @@ This project was originally completed by **Stephen Julian** as part of his **New
 
 ## Appendices
 
-### Arduino Files
-[Firmware Source Code](https://github.com/bizkiwi/serial-port-monitor/tree/main/arduino-files)
+### Appendix A: Arduino Files
+#### [Firmware Source Code](https://github.com/bizkiwi/serial-port-monitor/tree/main/arduino-files)
 
-### PCB Files
-[Gerber Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/pcb-files)
+### Appendix B: PCB Files
+#### [Gerber Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/pcb-files)
 
