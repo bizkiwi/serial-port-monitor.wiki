@@ -1,4 +1,4 @@
-# [Serial Port Monitor](https://github.com/bizkiwi/serial-port-monitor/wiki#serial-port-monitor-wiki)
+# [Serial Port Monitor Wiki](https://github.com/bizkiwi/serial-port-monitor/wiki#serial-port-monitor-wiki)
 
 ## [Introduction](https://github.com/bizkiwi/serial-port-monitor/wiki#introduction)
 
