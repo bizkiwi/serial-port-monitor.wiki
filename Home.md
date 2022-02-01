@@ -88,7 +88,7 @@ N/A
 The **Serial Port Monitor**, also known as **AutoScan**, was designed to automate the barcode scanning process of the **[Made Order Advisor (MOA)](https://github.com/bizkiwi/made-order-advisor/wiki)** order ready customer notification system.
 
 
-## Features Wish List
+## Wishing List
 Optoisolation circuit.
 
 ## Changes Log
@@ -99,7 +99,6 @@ TBC
 
 ## Getting Started
 TBC
-
 
 ## Testing
 TBC
@@ -140,13 +139,13 @@ This project was originally completed by **Stephen Julian** as part of his **New
 ## Appendices
 
 ### Appendix A: Arduino Files
-#### [Firmware Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/arduino-files)
+**_Arduino Files._ Retrieved from https://github.com/bizkiwi/serial-port-monitor/tree/main/arduino-files**
 
 ### Appendix B: BOM Files
-#### [PCB Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/bom-files)
+**_BOM Files._ Retrieved from https://github.com/bizkiwi/serial-port-monitor/tree/main/bom-files**
 
 ### Appendix C: Gerber Files
-#### [PCB Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/gerber-files)
+**_Gerber Files._ Retrieved from https://github.com/bizkiwi/serial-port-monitor/tree/main/gerber-files**
 
 ### Appendix D: Schematic Files
-#### [PCB Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/schematic-files)
+**_Schematic Files._ Retrieved from https://github.com/bizkiwi/serial-port-monitor/tree/main/schematic-files**
