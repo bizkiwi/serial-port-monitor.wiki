@@ -130,11 +130,11 @@ This project was originally completed by **Stephen Julian** as part of his **New
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
-**Julian, Stephen (2018). _Serial Port Monitor - DE6102 Project Report_. Retrieved from https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing** (~22MB PDF, 36 pages)
+**Julian, Stephen (2018). [_Serial Port Monitor - DE6102 Project Report._](https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing) (~22MB PDF, 36 pages)**
 
-**Julian, Stephen (2018). _Serial Port Monitor - Comparison of Old System vs New System_. Retrieved from https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing** (~6MB PDF, 5 pages)
+**Julian, Stephen (2018). [Serial Port Monitor - Comparison of Old System vs New System._](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing) (~6MB PDF, 5 pages)**
 
-**Julian, Stephen (2018). _Serial Port Monitor - Building a Series of Prototypes_. Retrieved from https://drive.google.com/file/d/1zIY08Cw1rOjD8Ep5TPsi30DC0ga_er2r/view?usp=sharing** (~12MB PDF, 4 pages)
+**Julian, Stephen (2018). [_Serial Port Monitor - Building a Series of Prototypes._](https://drive.google.com/file/d/1zIY08Cw1rOjD8Ep5TPsi30DC0ga_er2r/view?usp=sharing) (~12MB PDF, 4 pages)**
 
 
 ## Appendices
