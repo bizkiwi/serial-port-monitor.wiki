@@ -116,9 +116,9 @@ This project was originally completed by **Stephen Julian** as part of his **New
 
 **Julian, Stephen (2018). [Serial Port Monitor - DE6102 Project Report](https://drive.google.com/file/d/15fwXZiWurL8Bj4Hp4djAh-f6TK9udDMX/view?usp=sharing)** (~22MB PDF, 36 pages)
 
-**Julian, Stephen (2018). [Serial Port Monitor - Comparison of Old System vs New System](https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF, 5 pages)
+**Julian, Stephen (2018). _Serial Port Monitor - Comparison of Old System vs New System_ (https://drive.google.com/file/d/1pQdPBn4heP2tWoWr_QLsQ7ECWvxVQVrX/view?usp=sharing)** (~6MB PDF, 5 pages)
 
-**Julian, Stephen (2018). [Serial Port Monitor - Building a Series of Prototypes](https://drive.google.com/file/d/1zIY08Cw1rOjD8Ep5TPsi30DC0ga_er2r/view?usp=sharing)** (~12MB PDF, 4 pages)
+**Julian, Stephen (2018). _Serial Port Monitor - Building a Series of Prototypes_ (https://drive.google.com/file/d/1zIY08Cw1rOjD8Ep5TPsi30DC0ga_er2r/view?usp=sharing)** (~12MB PDF, 4 pages)
 
 
 ## Appendices
@@ -126,6 +126,6 @@ This project was originally completed by **Stephen Julian** as part of his **New
 ### Appendix A: Arduino Files
 #### [Firmware Source Code](https://github.com/bizkiwi/serial-port-monitor/tree/main/arduino-files)
 
-### Appendix B: PCB Files
-#### [Gerber Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/pcb-files)
+### Appendix B: Gerber Files
+#### [PCB Files](https://github.com/bizkiwi/serial-port-monitor/tree/main/gerber-files)
 
