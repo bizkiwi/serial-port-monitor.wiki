@@ -105,7 +105,20 @@ TBC
 TBC
 
 ## Conclusion
-TBC
+
+### Project Outcomes ###
+The developed system has been successfully demonstrated but is not yet ready for use outside of controlled conditions within a commercial environment. Compliance and certifications are needed before a device can be considered ready to commercialise.
+
+### Compliance and Certifications ###
+In an ideal world a commercially acceptable product would feature compliance with:
+* RoHS2
+* CE-Mark
+* FCC
+* UL Certification
+
+### Recommendations ###
+None of the prototypes built so far are ready to be used as commercial products and further development is needed in order to reach this point. Each prototype built has built upon what was learned from the previous one. The as yet unbuilt Prototype 4 would be another step forward yet it is fully expected that further development stages will be required in order to progress sufficiently to arrive at a commercially acceptable product.
+
 
 ## References
 
