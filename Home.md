@@ -91,7 +91,7 @@ The **Serial Port Monitor**, also known as **AutoScan**, was designed to automat
 ## Wishing List
 Optoisolation circuit.
 
-## Changes Log
+## Changes List
 N/A
 
 ## Shopping List
@@ -100,7 +100,7 @@ TBC
 ## Getting Started
 TBC
 
-## Testing
+## Testing List
 TBC
 
 ## Conclusion
