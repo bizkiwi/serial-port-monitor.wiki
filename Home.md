@@ -81,10 +81,10 @@ components can be soldered in future device variants based around this board.
 ![Serial Port Monitor Project Poster](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/serial-port-monitor-project-poster.jpg)
 
 
-## Cloud Services
+## Cloud Services List
 N/A
 
-## Integrations
+## Integrations List
 The **Serial Port Monitor**, also known as **AutoScan**, was designed to automate the barcode scanning process of the **[Made Order Advisor (MOA)](https://github.com/bizkiwi/made-order-advisor/wiki)** order ready customer notification system.
 
 
@@ -97,7 +97,7 @@ N/A
 ## Shopping List
 TBC
 
-## Getting Started
+## Starting List
 TBC
 
 ## Testing List
