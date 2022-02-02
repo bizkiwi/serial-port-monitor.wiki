@@ -124,8 +124,8 @@ None of the prototypes built so far are ready to be used as commercial products 
 
 ## References
 
-**This project was originally completed by [Stephen Julian of BizKiwi](https://github.com/bizkiwi/bizkiwi/wiki) as part of his New Zealand Diploma of Engineering (Electronics) studies. **
-**This GitHub repository delivers on intentions to publish the project work under the [MIT Licence](https://choosealicense.com/licenses/mit/)**.
+**This project was originally completed by [Stephen Julian of BizKiwi](https://github.com/bizkiwi/bizkiwi/wiki) as part of his New Zealand Diploma of Engineering (Electronics) studies.**
+**This GitHub repository delivers on intentions to publish the project work under the [MIT Licence](https://choosealicense.com/licenses/mit/).**
 
 **While this wiki provides a summary, the complete original project documentation is available in Adobe PDF format below:**
 
