@@ -16,19 +16,19 @@
 
 ## [Prototype V3: New MCU](#prototype-v3-upgrade-mcu-pcb-add-lipo-battery-rtc-ntp) ##
 
-## [Cloud Services   ](#cloud-services) ##
+## [Cloud Services List   ](#cloud-services-list) ##
 
-## [Integrations   ](#integrations) ##
+## [Integrations List   ](#integrations-list) ##
 
 ## [Wish List   ](#wish-list) ##
 
-## [Changes List  ](#changes-log) ##
+## [Changes List  ](#changes-list) ##
 
 ## [Shopping List   ](#shopping-list) ##
 
-## [Getting Started   ](#getting-started) ##
+## [Starting List   ](#starting-list) ##
 
-## [Testing List  ](#testing) ##
+## [Testing List  ](#testing-list) ##
 
 ## [Conclusion   ](#conclusion) ##
 
