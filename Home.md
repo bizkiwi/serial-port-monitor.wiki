@@ -88,7 +88,7 @@ N/A
 The **Serial Port Monitor**, also known as **AutoScan**, was designed to automate the barcode scanning process of the **[Made Order Advisor (MOA)](https://github.com/bizkiwi/made-order-advisor/wiki)** order ready customer notification system.
 
 
-## Wishing List
+## Wish List
 Optoisolation circuit.
 
 ## Changes List
