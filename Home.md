@@ -149,3 +149,6 @@ This project was originally completed by **Stephen Julian** as part of his **New
 
 ### Appendix D: Schematic Files
 **_Schematic Files._ Retrieved from https://github.com/bizkiwi/serial-port-monitor/tree/main/schematic-files**
+
+### Appendix E: Pick and Place Files
+**_Pick and Place Files._ Retrieved from https://github.com/bizkiwi/serial-port-monitor/tree/main/pickandplace-files**
