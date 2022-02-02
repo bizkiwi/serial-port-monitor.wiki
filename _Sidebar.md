@@ -20,7 +20,7 @@
 
 ## [Integrations   ](#integrations) ##
 
-## [Wishing List   ](#features-wish-list) ##
+## [Wish List   ](#wish-list) ##
 
 ## [Changes List  ](#changes-log) ##
 
@@ -31,6 +31,8 @@
 ## [Testing List  ](#testing) ##
 
 ## [Conclusion   ](#conclusion) ##
+
+## [Resources   ](#resources) ##
 
 ## [References   ](#references) ##
 
