@@ -16,12 +16,12 @@ The objective of this project was to build a Serial Port Monitor device capable 
 
 ## Research
 Information and content for this report was gathered from photographs, diagrams and screenshots taken during the project, content sourced from Internet websites.
-Various hardware RS-232 serial Input / Output (IO) monitors were found to be currently available in the market. These typically capture data transmitted along a serial cable and forward all of this data to a PC or server for analysis with protocol analyzer software.
+Various hardware RS-232 serial Input / Output (IO) monitors were found to be currently available in the market. These typically capture data transmitted along a serial cable and forward all of this data to a PC or server for analysis with protocol analyser software.
 
-**Broadly the market is split into 3 categories including devices with data forwarding via:**
+**Broadly the market is split into 3 categories including devices with data forwarding via:
 1. USB interface.
 2. Ethernet interface.
-3. Bluetooth interface.
+3. Bluetooth interface.**
 
 Market research was unable to find existing hardware capable of on-board protocol analysis (parse for key word/s of interest using delimiters) as they instead perform this function with external servers or PC hardware and software.
 
@@ -40,7 +40,7 @@ An Agile approach to rapid prototyping was adopted to build a series of prototyp
 
 ## Prototype V1: Breadboard
 
-The objective for Prototype 1 was to complete a simple functional prototype and successfully test this under controlled conditions in a real world Quick Service Restaurant (QSR).
+The objective for Prototype V1 was to complete a simple functional prototype and successfully test this under controlled conditions in a real world Quick Service Restaurant (QSR).
 
 ![Prototype V1: Breadboard Circuit](https://github.com/bizkiwi/serial-port-monitor/blob/main/docs/prototype-v1-breadboard-circuit.jpg)
 
@@ -49,9 +49,9 @@ The objective for Prototype 1 was to complete a simple functional prototype and 
 
 ## Prototype V2: LCD, Case
 
-While Prototype 1 was found to be functionally successful during trials a great deal of improvement would be needed to sustain the harsh environment of a Quick Service Restaurant (QSR).
+While Prototype V1 was found to be functionally successful during trials a great deal of improvement would be needed to sustain the harsh environment of a Quick Service Restaurant (QSR).
 
-Goals for Prototype 2 included addition of:
+Goals for Prototype V2 included addition of:
 * Water resistant enclosure
 * Water resistant cable gland
 * Water resistant Reset button
@@ -64,9 +64,9 @@ Goals for Prototype 2 included addition of:
 
 ## Prototype V3: Custom PCB
 
-Prototype 2 was functionally successful however it also highlighted some important issues to resolve. The enclosure space was too crowded and this was largely due to there being so many connection wires.
+Prototype V2 was functionally successful however it also highlighted some important issues to resolve. The enclosure space was too crowded and this was largely due to there being so many connection wires.
 
-Goals for Prototype 3:
+Goals for Prototype V3:
 * Replacement of the mini breadboard (and the wiring introduced in Prototype 2)
 with a single PCB Adapter Board (PCB V1).
 * Addition of protoboard space on the PCB where if needed additional
@@ -109,11 +109,11 @@ TBC
 The developed system has been successfully demonstrated but is not yet ready for use outside of controlled conditions within a commercial environment. Compliance and certifications are needed before a device can be considered ready to commercialise.
 
 ### Compliance and Certifications ###
-In an ideal world a commercially acceptable product would feature compliance with:
+**In an ideal world a commercially acceptable product would feature compliance with:
 * RoHS2
 * CE-Mark
 * FCC
-* UL Certification
+* UL Certification**
 
 ### Recommendations ###
 None of the prototypes built so far are ready to be used as commercial products and further development is needed in order to reach this point. Each prototype built has built upon what was learned from the previous one. The as yet unbuilt Prototype 4 would be another step forward yet it is fully expected that further development stages will be required in order to progress sufficiently to arrive at a commercially acceptable product.
